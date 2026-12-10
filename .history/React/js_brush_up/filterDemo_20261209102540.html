@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+     <h1 id = "d1">
+
+     </h1>
+
+    <script>
+      
+      let cart = [
+        {
+                    id:1,
+                    name:"laptop",
+                    quantity:1,
+                    catagory:"electronics",
+                    inSatck:true,
+                    price:200
+                },
+                {
+                    id:2,
+                    name:"mouse",
+                    quantity:1,
+                    catagory:"acceseris",
+                    inSatck:true,
+                    price:300
+                },
+                {
+                    id:3,
+                    name:"Headphon",
+                    quantity:2,
+                    catagory:"electronics",
+                    inSatck:true,
+                    price:400
+                }
+      ]
+
+      //forEach
+cart.forEach((product)=>{
+     
+    document.write("<br>"+ product.name+ " :"+product.category);
+    //   hed.innerHTML + = "<br>" +product.name + ":"product.category
+});
+
+ let productname = cart.map((product)=>{
+    return product.name
+ });
+
+  document.write("<br>"+productname)
+  console.log(productname);
+
+  let subtotals = cart.map((product)=>{
+    return{
+        name : product.name,
+        subtotal : product.price*product.quantity
+    };
+  });
+  console.log(subtotals);
+
+  //filter
+
+  let products = cart.filter((p)=>{
+    return p.price>300;
+  })
+  console.log(products)
+      
+    </script>
+</body>
+</html>

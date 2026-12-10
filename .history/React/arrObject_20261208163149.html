@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        let emp =[
+            {
+                id : 1,
+                name : "nisha",
+                salary : 2000 
+
+            },
+            {
+                id : 2,
+                name : "isha",
+                salary : 2000 
+
+            },
+            {
+                id : 3,
+                name : "disha",
+                salary : 2000 
+
+            }
+        ]
+        
+        document.write(emp[0].id+ " " +emp[0].name+ " " +emp[0].salary);
+        
+        for(i of emp){
+            document.writeln("<br>"+i.id+ " " +i.name+ " "+i.salary);
+        }
+
+        for(i in emp){
+            document.write("<br>"+ i ":" +emp[i]);
+        }
+    </script>
+</body>
+</html>
