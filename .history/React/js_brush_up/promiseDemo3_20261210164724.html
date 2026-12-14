@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        fetch("https://jsonplaceholder.typicode.com/users/1")
+        .then((Response)=>{
+            if(!Response.ok){
+                throw new Error("network issue!!")
+            }
+            return Response.json();
+        })
+        .then((data)=>{
+            console.log("user data:",data)
+        }).catch((err)=>{
+            console.log(err)
+        }).finally(()=>{
+            console.log(object)
+        })
+    </script>
+</body>
+</html>

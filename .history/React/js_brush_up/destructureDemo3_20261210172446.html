@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+              //destructring in function parameter
+
+              const emp={
+                  name:"meena",
+                  age:22,
+                  designation:"trainer"
+              };
+
+
+            //   function disp(emp)
+            //   {
+            //           document.write(emp.name+"  "+emp.age+" "+emp.designation)
+
+            //   }
+
+
+               function disp({name,age,designation})
+               {
+                  document.write(name+"  "+age+" "+designation)
+               }
+
+              disp(emp);
+
+
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function fetchUserData() {
+        return new Promise((resolve, reject) => {
+          alert("Fetching Data......");
+
+          setTimeout(() => {
+            const success = true;
+
+            if (success) {
+              resolve({
+                id: 101,
+                name: "Ajinkya",
+                dream: "₹₹₹₹₹",
+              });
+            } else {
+              reject("Failed to fetch the record!!");
+            }
+          }, 4000);
+        });
+      }
+
+      fetchUserData()
+        .then((data) => {
+          console.log("User Data : " + data.id+" "+dsts.name);
+        })
+        .catch((err) => {
+          console.log("Operation Failed!!");
+        })
+        .finally(() => {
+          console.log("Db Closed!!!");
+        });
+    </script>
+  </body>
+</html>
